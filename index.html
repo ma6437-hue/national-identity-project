@@ -1,0 +1,1394 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مشروع ترسيخ الهوية الوطنية لمواجهة الإرهاب الفكري | كلية الآثار - جامعة الفيوم</title>
+    <!-- خطوط عربية احترافية -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- مكتبة الأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- ملف التنسيقات -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- زر القائمة للموبايل -->
+    <button class="mobile-toggle" onclick="toggleSidebar()" aria-label="القائمة">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <!-- القائمة الجانبية بالـ 10 تابات مرتبة -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="logos-container">
+                <div class="logo-box" title="جامعة الفيوم">
+                    <img src="assets/images/fayoum-logo.jpeg" alt="جامعة الفيوم" onerror="this.style.display='none'; this.parentElement.innerText='الجامعة'">
+                </div>
+                <div class="logo-box" title="كلية الآثار">
+                    <img src="assets/images/arch-logo.jpeg" alt="كلية الآثار" onerror="this.style.display='none'; this.parentElement.innerText='الآثار'">
+                </div>
+                <div class="logo-box" title="شعار المشروع">
+                    <img src="assets/images/cnip-logo.jpg" alt="شعار المشروع" onerror="this.style.display='none'; this.parentElement.innerText='CNIP'">
+                </div>
+            </div>
+            <h2>مشروع ترسيخ الهوية الوطنية</h2>
+            <p>كلية الآثار - جامعة الفيوم</p>
+        </div>
+
+        <ul class="nav-tabs">
+            <li class="nav-item"><a class="nav-link active" data-tab="home" onclick="openTab('home', this)"><i class="fas fa-home"></i> الصفحة الرئيسية</a></li>
+            <li class="nav-item"><a class="nav-link" data-tab="description" onclick="openTab('description', this)"><i class="fas fa-info-circle"></i> وصف المشروع</a></li>
+            <li class="nav-item"><a class="nav-link" data-tab="summary" onclick="openTab('summary', this)"><i class="fas fa-file-alt"></i> ملخص المشروع</a></li>
+            <li class="nav-item"><a class="nav-link" data-tab="activities" onclick="openTab('activities', this)"><i class="fas fa-landmark"></i> أنشطة المشروع</a></li>
+            <li class="nav-item"><a class="nav-link" data-tab="workshops" onclick="openTab('workshops', this)"><i class="fas fa-chalkboard-teacher"></i> الدورات التدريبية والندوات</a></li>
+            <li class="nav-item"><a class="nav-link" data-tab="initiative" onclick="openTab('initiative', this)"><i class="fas fa-seedling"></i> مبادرة "جذورنا بتحمينا"</a></li>
+            <li class="nav-item"><a class="nav-link" data-tab="publications" onclick="openTab('publications', this)"><i class="fas fa-book-open"></i> المنشورات الثقافية</a></li>
+            <li class="nav-item"><a class="nav-link" data-tab="educational" onclick="openTab('educational', this)"><i class="fas fa-photo-video"></i> المواد التثقيفية</a></li>
+            <li class="nav-item"><a class="nav-link" data-tab="admin-team" onclick="openTab('admin-team', this)"><i class="fas fa-user-tie"></i> الفريق الإداري</a></li>
+            <li class="nav-item"><a class="nav-link" data-tab="exec-team" onclick="openTab('exec-team', this)"><i class="fas fa-users"></i> الفريق التنفيذي</a></li>
+        </ul>
+
+        <!-- زر بيدج الفيسبوك في القائمة الجانبية -->
+        <div class="sidebar-social">
+            <a href="https://www.facebook.com/profile.php?id=61578008881270" target="_blank" rel="noopener noreferrer" class="fb-sidebar-btn">
+                <i class="fab fa-facebook-f"></i> الصفحة الرسمية على فيسبوك
+            </a>
+        </div>
+    </aside>
+
+    <!-- محتوى الصفحات الـ 10 -->
+    <main class="main-content">
+
+        <!-- ==========================================
+             1. الصفحة الرئيسية
+             ========================================== -->
+        <section id="home" class="tab-section active">
+            <div class="hero-banner">
+                <span class="hero-badge"><i class="fas fa-university"></i> مشروع طلابي - كلية الآثار جامعة الفيوم</span>
+                <h1>مشروع ترسيخ الهوية الوطنية لمواجهة الإرهاب الفكري من خلال دراسة تاريخ الآثار</h1>
+                <p>ننطلق من عراقة التاريخ المصري وثراء تراثه الحضاري لبناء وعي طلابي ومجتمعي مستنير، يجمع بين أصالة المعرفة الأثرية وأحدث التقنيات الرقمية.</p>
+                <div class="hero-actions">
+                    <button class="btn-gold" onclick="openTab('initiative')">
+                        <i class="fas fa-seedling"></i> مبادرة "جذورنا بتحمينا"
+                    </button>
+                    <button class="btn-outline" onclick="openTab('activities')">
+                        <i class="fas fa-landmark"></i> استكشف أنشطة المشروع
+                    </button>
+                    <a href="https://www.facebook.com/profile.php?id=61578008881270" target="_blank" rel="noopener noreferrer" class="btn-fb-hero">
+                        <i class="fab fa-facebook"></i> تابعنا على فيسبوك
+                    </a>
+                </div>
+            </div>
+
+            <!-- قسم فريق إعداد وتطوير الموقع وجمع البيانات (مباشرة بعد البانر الأزرق) -->
+            <div class="dev-team-section" style="margin-top: 0; margin-bottom: 35px; padding-top: 0; padding-bottom: 35px; border-top: none; border-bottom: 2px dashed rgba(212, 175, 55, 0.35);">
+                <div class="section-header">
+                    <span class="dev-badge"><i class="fas fa-laptop-code"></i> التوثيق الرقمي والتطوير التقني</span>
+                    <h2>فريق إعداد الموقع وجمع البيانات</h2>
+                    <p>نخبة من طلاب كلية الآثار جمعوا بين الشغف بالمعرفة الأثرية والمهارة الرقمية لتوثيق فعاليات المشروع وبناء هذه المنصة</p>
+                </div>
+
+                <div class="grid-4">
+                    <!-- 1. ممدوح أحمد عبد المالك -->
+                    <div class="card dev-card">
+                        <div class="team-img dev-img">
+                            <img src="assets/images/dev1.jpg" alt="ممدوح أحمد عبد المالك" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-graduate\'></i>'">
+                        </div>
+                        <h3>ممدوح أحمد عبد المالك</h3>
+                        <span class="team-role">تصميم وتطوير المنصة الرقمية</span>
+                        <p>بناء الهيكل البرمجي للموقع وتنسيق واجهات العرض الرقمي لتقديم محتوى المشروع بأسلوب تفاعلي معاصر.</p>
+                    </div>
+
+                    <!-- 2. معاذ عماد محمد -->
+                    <div class="card dev-card">
+                        <div class="team-img dev-img">
+                            <img src="assets/images/dev2.jpg" alt="معاذ عماد محمد" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-graduate\'></i>'">
+                        </div>
+                        <h3>معاذ عماد محمد</h3>
+                        <span class="team-role">توثيق المحتوى والأرشفة الرقمية</span>
+                        <p>جمع وتدقيق البيانات العلمية والأثرية وتنظيم الكتيبات والمواد التثقيفية الصادرة عن المشروع.</p>
+                    </div>
+
+                    <!-- 3. رودينا عيد مصطفى -->
+                    <div class="card dev-card">
+                        <div class="team-img dev-img">
+                            <img src="assets/images/dev3.jpg" alt="رودينا عيد مصطفى" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-graduate\'></i>'">
+                        </div>
+                        <h3>رودينا عيد مصطفى</h3>
+                        <span class="team-role">إعداد البيانات والتنسيق الإعلامي</span>
+                        <p>حصر أنشطة وندوات المشروع وتنسيق التغطية الإعلامية والوسائط المرئية بدقة واحترافية.</p>
+                    </div>
+
+                    <!-- 4. إبراهيم محمد إبراهيم -->
+                    <div class="card dev-card">
+                        <div class="team-img dev-img">
+                            <img src="assets/images/dev4.jpg" alt="إبراهيم محمد إبراهيم" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-graduate\'></i>'">
+                        </div>
+                        <h3>إبراهيم محمد إبراهيم</h3>
+                        <span class="team-role">جمع البيانات والتوثيق الميداني</span>
+                        <p>تجميع وتوثيق الفعاليات الميدانية والورش التدريبية ومراجعتها لضمان تكامل السجل الرقمي للمشروع.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="goal-box">
+                <div class="goal-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="goal-content">
+                    <h3>الهدف العام من المشروع</h3>
+                    <p>
+                        يسعى المشروع إلى توفير قاعدة معرفية قوية لدى الطلاب تساعد في مقاومة التأثيرات الفكرية السلبية والإيديولوجيات المتطرفة، وتعزيز الاستقرار والهوية الوطنية من خلال هذا الفهم العميق للتاريخ الثقافي، مما يساهم في بناء جبهة فكرية قوية ضد الأفكار المتطرفة والإيديولوجيات الإرهابية.
+                    </p>
+                </div>
+            </div>
+
+            <div class="section-header">
+                <h2>الجانب الابتكاري في المشروع</h2>
+                <p>دمج تقنيات حديثة وأساليب تعليمية مبتكرة لدراسة وترويج التراث الثقافي</p>
+            </div>
+
+            <div class="grid-2">
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-vr-cardboard"></i></div>
+                    <h3>التكنولوجيا الرقمية والتجارب التفاعلية</h3>
+                    <p>استخدام التكنولوجيا الرقمية لإنشاء تجارب تفاعلية تعرّف الأفراد بالآثار التاريخية والمواقع التراثية بطريقة جذابة وواقعية.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-users-cog"></i></div>
+                    <h3>المشاركة المجتمعية والورش التفاعلية</h3>
+                    <p>المشاركة المجتمعية وتنفيذ ورش عمل وندوات تفاعلية عبر الإنترنت لزيادة التفاعل مع الشباب والمجتمعات المحلية، مما يعزز من تأثير المشروع.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>التحليل البياني والذكاء الاصطناعي</h3>
+                    <p>التحليل البياني واستخدام أدوات تحليل البيانات والذكاء الاصطناعي لتتبع وتقييم تأثير المشروع على الوعي الثقافي والتصدي للأفكار المتطرفة.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-handshake"></i></div>
+                    <h3>التعاون بين المؤسسات الثقافية</h3>
+                    <p>التعاون بين المؤسسات وعقد بروتوكولات ومبادرات مع متاحف وجامعات ومنظمات ثقافية لتوسيع نطاق الوصول وتبادل المعرفة، مما يعزز من قوة المشروع ويزيد من تأثيره على المجتمع.</p>
+                </div>
+            </div>
+
+            <div class="highlight-note">
+                <i class="fas fa-sparkles" style="color: var(--pharaonic-gold); margin-left: 8px;"></i>
+                هذه الابتكارات تجعل المشروع أكثر فعالية في جذب الانتباه وتوفير طرق جديدة لتعلم وتقدير التراث الثقافي، مما يعزز من قدرته على مواجهة الإرهاب الفكري بطرق حديثة وفعّالة.
+            </div>
+        </section>
+
+        <!-- ==========================================
+             2. وصف المشروع
+             ========================================== -->
+        <section id="description" class="tab-section">
+            <div class="section-header">
+                <h2>وصف المشروع</h2>
+                <p>الإطار الفكري والأهداف الاستراتيجية والجانب الابتكاري للمشروع</p>
+            </div>
+
+            <div class="goal-box">
+                <div class="goal-icon">
+                    <i class="fas fa-landmark"></i>
+                </div>
+                <div class="goal-content">
+                    <h3>وصف المشروع</h3>
+                    <p>
+                        مشروع <strong>"ترسيخ الهوية الوطنية لمواجهة الإرهاب الفكري"</strong> يهدف إلى تعزيز الوعي الثقافي والتاريخي عبر دراسة تاريخ الآثار، من خلال هذا المشروع يتم تسليط الضوء على الإرث الحضاري العريق للأمة والذي يعكس الهوية الوطنية والقيم الثقافية، ويتضمن المشروع جمع وتحليل المعلومات عن الآثار التاريخية والترويج لها كوسيلة لتقوية الانتماء الوطني ومواجهة الأفكار المتطرفة، بالإضافة إلى تزويد الأفراد بالمعرفة التاريخية التي تعزز من فهمهم لتراثهم وتمنحهم أدوات للتصدي للإيديولوجيات المتطرفة. بالتالي، يساهم المشروع في تعزيز الوحدة الوطنية وتعميق الانتماء الثقافي كدرع واقٍ ضد التهديدات الفكرية.
+                    </p>
+                </div>
+            </div>
+
+            <div class="goal-box">
+                <div class="goal-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="goal-content">
+                    <h3>الهدف العام من المشروع</h3>
+                    <p>
+                        يسعى المشروع إلى توفير قاعدة معرفية قوية لدى الطلاب تساعد في مقاومة التأثيرات الفكرية السلبية والإيديولوجيات المتطرفة، وتعزيز الاستقرار والهوية الوطنية من خلال هذا الفهم العميق للتاريخ الثقافي، مما يساهم في بناء جبهة فكرية قوية ضد الأفكار المتطرفة والإيديولوجيات الإرهابية.
+                    </p>
+                </div>
+            </div>
+
+            <div class="section-header" style="margin-top: 35px;">
+                <h2>الجانب الابتكاري في المشروع</h2>
+                <p>الجانب الابتكاري من مشروع "ترسيخ الهوية الوطنية لمواجهة الإرهاب الفكري" يتمثل في دمج تقنيات حديثة وأساليب تعليمية مبتكرة لدراسة وترويج التراث الثقافي</p>
+            </div>
+
+            <div class="grid-2">
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-vr-cardboard"></i></div>
+                    <h3>التكنولوجيا الرقمية والتجارب التفاعلية</h3>
+                    <p>استخدام التكنولوجيا الرقمية لإنشاء تجارب تفاعلية تعرّف الأفراد بالآثار التاريخية والمواقع التراثية بطريقة جذابة وواقعية.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-users-cog"></i></div>
+                    <h3>المشاركة المجتمعية والورش التفاعلية</h3>
+                    <p>المشاركة المجتمعية وتنفيذ ورش عمل وندوات تفاعلية عبر الإنترنت لزيادة التفاعل مع الشباب والمجتمعات المحلية، مما يعزز من تأثير المشروع.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>التحليل البياني والذكاء الاصطناعي</h3>
+                    <p>التحليل البياني واستخدام أدوات تحليل البيانات والذكاء الاصطناعي لتتبع وتقييم تأثير المشروع على الوعي الثقافي والتصدي للأفكار المتطرفة.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-handshake"></i></div>
+                    <h3>التعاون بين المؤسسات الثقافية</h3>
+                    <p>التعاون بين المؤسسات وعقد بروتوكولات ومبادرات مع متاحف وجامعات ومنظمات ثقافية لتوسيع نطاق الوصول وتبادل المعرفة، مما يعزز من قوة المشروع ويزيد من تأثيره على المجتمع.</p>
+                </div>
+            </div>
+
+            <div class="highlight-note">
+                <i class="fas fa-sparkles" style="color: var(--pharaonic-gold); margin-left: 8px;"></i>
+                هذه الابتكارات تجعل المشروع أكثر فعالية في جذب الانتباه وتوفير طرق جديدة لتعلم وتقدير التراث الثقافي، مما يعزز من قدرته على مواجهة الإرهاب الفكري بطرق حديثة وفعّالة.
+            </div>
+        </section>
+
+        <!-- ==========================================
+             3. ملخص المشروع
+             ========================================== -->
+        <section id="summary" class="tab-section">
+            <div class="section-header">
+                <h2>ملخص المشروع</h2>
+                <p>التعريف بالمشروع، الموقف الراهن، منهج العمل، الأهداف، النتائج، والتأثير المتوقع</p>
+            </div>
+
+            <div class="goal-box">
+                <div class="goal-icon">
+                    <i class="fas fa-book-open"></i>
+                </div>
+                <div class="goal-content">
+                    <h3>التعريف بالمشروع</h3>
+                    <p>
+                        يهدف هذا المشروع إلى ترسيخ الهوية الوطنية كأداة أساسية لمواجهة الإرهاب الفكري، وذلك من خلال دراسة تاريخ الآثار والتراث الثقافي. يعتمد المشروع على تقديم وعي أعمق بالتاريخ الحضاري للوطن من خلال تسليط الضوء على القيم والمفاهيم التي ترسخ الانتماء الوطني، ويستند إلى فكرة أن فهم التاريخ يُعزز الانتماء ويُقوّي المجتمع ضد التيارات الفكرية المتطرفة التي تسعى لتقويض الاستقرار والهوية الثقافية.
+                    </p>
+                </div>
+            </div>
+
+            <div class="goal-box">
+                <div class="goal-icon">
+                    <i class="fas fa-exclamation-circle"></i>
+                </div>
+                <div class="goal-content">
+                    <h3>الموقف الراهن</h3>
+                    <p>
+                        في ظل تصاعد الإرهاب الفكري والتطرف، تبرز الحاجة الماسة إلى مشاريع تعزز الهوية الوطنية وتقف في وجه الأفكار الهدامة، حيث يعاني الكثير من الأفراد وخاصة الشباب من ضعف في إدراكهم للتراث الثقافي والحضاري، مما يجعلهم عرضة لهذه التأثيرات.
+                    </p>
+                </div>
+            </div>
+
+            <div class="section-header" style="margin-top: 30px;">
+                <h2>منهج وأسلوب العمل</h2>
+                <p>الركائز التنفيذية لتحقيق أهداف المشروع</p>
+            </div>
+
+            <div class="grid-3">
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-search"></i></div>
+                    <h3>جمع المعلومات</h3>
+                    <p>إعداد دراسة شاملة حول تاريخ الآثار والتراث الثقافي الوطني وتوثيق محطاته المضيئة.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-photo-video"></i></div>
+                    <h3>تطوير محتوى تثقيفي</h3>
+                    <p>إنتاج مواد تعليمية وتثقيفية موجهة لشرائح مختلفة من المجتمع، تشمل الوسائط الرقمية، الندوات، والورش التدريبية.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-users"></i></div>
+                    <h3>التفاعل المجتمعي</h3>
+                    <p>إقامة فعاليات تثقيفية ومبادرات ميدانية تسلط الضوء على التراث الحضاري وتعزز المشاركة الشبابية.</p>
+                </div>
+            </div>
+
+            <div class="grid-2" style="margin-top: 30px;">
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-bullseye"></i></div>
+                    <h3>الأهداف المحددة للمشروع</h3>
+                    <ul style="padding-right: 20px; line-height: 1.9; color: var(--text-muted); margin-top: 10px;">
+                        <li>تعزيز الوعي المجتمعي بالتراث الثقافي للتعامل الأمثل مع الإرهاب الفكري.</li>
+                        <li>تقوية الهوية الوطنية، وتعظيم مكانة مؤسسات الدولة والجيش عبر العصور.</li>
+                        <li>مكافحة الأفكار المتطرفة وتوفير أدوات لتعزيز الوعي بالأثر السلبي للأفكار الهدامة على المجتمع.</li>
+                        <li>دمج التكنولوجيا في التعليم وبناء شراكات مجتمعية واستخدام تقنيات حديثة لتعزيز التفاعل مع التراث.</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-award"></i></div>
+                    <h3>النتائج المحققة والمستهدفة</h3>
+                    <ul style="padding-right: 20px; line-height: 1.9; color: var(--text-muted); margin-top: 10px;">
+                        <li>رفع مستوى الوعي المجتمعي حول أهمية التراث في تشكيل الهوية الوطنية.</li>
+                        <li>تعزيز القيم الوطنية والانتماء المجتمعي بين الأفراد.</li>
+                        <li>تقليل تأثير الجماعات المتطرفة والأفكار الهدامة من خلال تقديم محتوى تثقيفي حول التراث الوطني.</li>
+                        <li>تحسين مستوى الفهم بين الشباب لقيم التسامح، والانتماء، والمسؤولية المجتمعية.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="goal-box" style="margin-top: 30px;">
+                <div class="goal-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <div class="goal-content">
+                    <h3>التأثير المتوقع من تنفيذ المشروع</h3>
+                    <p>
+                        من المتوقع أن يُسهم المشروع في تقوية جدار الحماية الفكرية ضد الإرهاب الفكري، ويعزز قيم الانتماء الوطني بين الأجيال المختلفة، كما سيساهم في الحفاظ على التراث الثقافي من خلال زيادة الوعي بأهميته، وتشجيع الأفراد على المشاركة في حماية هذا التراث. في النهاية، سيؤدي المشروع إلى خلق بيئة أكثر وعياً وثقافة، قادرة على الوقوف في وجه الأفكار المتطرفة.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             4. أنشطة المشروع (8 كتيبات ومطويات PDF - Google Drive)
+             ========================================== -->
+        <section id="activities" class="tab-section">
+            <div class="section-header">
+                <h2>أنشطة المشروع</h2>
+                <p>الكتيبات والمطويات التثقيفية والتوثيقية الصادرة عن مشروع ترسيخ الهوية الوطنية</p>
+            </div>
+
+            <div class="grid-3">
+                <!-- 1 -->
+                <div class="card">
+                    <a href="https://drive.google.com/file/d/1G37vxVycITKMRDHWC2E8PbechertIGKb/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="video-poster-link">
+                        <img src="https://drive.google.com/thumbnail?id=1G37vxVycITKMRDHWC2E8PbechertIGKb&sz=w800" alt="كتيب التراث الثقافي وأهميته في تعزيز الهوية الوطنية" class="gallery-img" style="margin-bottom:0;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="video-poster-box" style="display:none;">
+                            <div class="video-play-circle"><i class="fas fa-book-open"></i></div>
+                            <span class="video-poster-title">كتيب التراث الثقافي وأهميته في تعزيز الهوية الوطنية</span>
+                        </div>
+                    </a>
+                    <span class="badge-tag">كتيب تثقيفي</span>
+                    <h3>كتيب التراث الثقافي وأهميته في تعزيز الهوية الوطنية</h3>
+                    <p>دراسة مبسطة حول دور التراث الثقافي والحضاري في ترسيخ الهوية وبناء الوعي الوطني.</p>
+                    <a href="https://drive.google.com/file/d/1G37vxVycITKMRDHWC2E8PbechertIGKb/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fas fa-file-pdf"></i> تصفح الكتيب (PDF)
+                    </a>
+                </div>
+
+                <!-- 2 -->
+                <div class="card">
+                    <a href="https://drive.google.com/file/d/1jPxQi0hOPb2rE4E0eyVJ04SJzEUsJZDg/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="video-poster-link">
+                        <img src="https://drive.google.com/thumbnail?id=1jPxQi0hOPb2rE4E0eyVJ04SJzEUsJZDg&sz=w800" alt="كتيب دور مؤسسات الدولة والجيش عبر العصور" class="gallery-img" style="margin-bottom:0;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="video-poster-box" style="display:none;">
+                            <div class="video-play-circle"><i class="fas fa-shield-alt"></i></div>
+                            <span class="video-poster-title">كتيب دور مؤسسات الدولة والجيش عبر العصور</span>
+                        </div>
+                    </a>
+                    <span class="badge-tag">كتيب تاريخي</span>
+                    <h3>كتيب دور مؤسسات الدولة والجيش عبر العصور</h3>
+                    <p>توثيق تاريخي لدور مؤسسات الدولة الوطنية والجيش المصري في حماية الوطن عبر العصور.</p>
+                    <a href="https://drive.google.com/file/d/1jPxQi0hOPb2rE4E0eyVJ04SJzEUsJZDg/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fas fa-file-pdf"></i> تصفح الكتيب (PDF)
+                    </a>
+                </div>
+
+                <!-- 3 -->
+                <div class="card">
+                    <a href="https://drive.google.com/file/d/13MoqnWJ1tvpGuG7U9vxfGQ7WrZbWLA0Q/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="video-poster-link">
+                        <img src="https://drive.google.com/thumbnail?id=13MoqnWJ1tvpGuG7U9vxfGQ7WrZbWLA0Q&sz=w800" alt="مطوية مبادرة الهوية الوطنية في مصر" class="gallery-img" style="margin-bottom:0;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="video-poster-box" style="display:none;">
+                            <div class="video-play-circle"><i class="fas fa-file-alt"></i></div>
+                            <span class="video-poster-title">مطوية مبادرة الهوية الوطنية في مصر</span>
+                        </div>
+                    </a>
+                    <span class="badge-tag">مطوية توعوية</span>
+                    <h3>مطوية مبادرة الهوية الوطنية في مصر</h3>
+                    <p>مطوية تعريفية بأهداف المبادرة ورسالتها في تعزيز الانتماء ومواجهة الإرهاب الفكري.</p>
+                    <a href="https://drive.google.com/file/d/13MoqnWJ1tvpGuG7U9vxfGQ7WrZbWLA0Q/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fas fa-file-pdf"></i> تصفح المطوية (PDF)
+                    </a>
+                </div>
+
+                <!-- 4 -->
+                <div class="card">
+                    <a href="https://drive.google.com/file/d/14RJjTYm-lykTkaU4bFyPEwrn1zDKVIZ3/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="video-poster-link">
+                        <img src="https://drive.google.com/thumbnail?id=14RJjTYm-lykTkaU4bFyPEwrn1zDKVIZ3&sz=w800" alt="مطوية الجيش المصري بين اسطورة الإنقاذ" class="gallery-img" style="margin-bottom:0;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="video-poster-box" style="display:none;">
+                            <div class="video-play-circle"><i class="fas fa-medal"></i></div>
+                            <span class="video-poster-title">مطوية الجيش المصري بين أسطورة الإنقاذ</span>
+                        </div>
+                    </a>
+                    <span class="badge-tag">مطوية تاريخية</span>
+                    <h3>مطوية الجيش المصري بين أسطورة الإنقاذ</h3>
+                    <p>إضاءة تاريخية على بطولات الجيش المصري وعقيدته الوطنية الراسخة في حماية الأرض.</p>
+                    <a href="https://drive.google.com/file/d/14RJjTYm-lykTkaU4bFyPEwrn1zDKVIZ3/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fas fa-file-pdf"></i> تصفح المطوية (PDF)
+                    </a>
+                </div>
+
+                <!-- 5 -->
+                <div class="card">
+                    <a href="https://drive.google.com/file/d/1-CBjpxIfNQYGijyeg5egltmTtsFfAG1-/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="video-poster-link">
+                        <img src="https://drive.google.com/thumbnail?id=1-CBjpxIfNQYGijyeg5egltmTtsFfAG1-&sz=w800" alt="مبادرة الهوية الوطنية بعنوان جذورنا بتحمينا" class="gallery-img" style="margin-bottom:0;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="video-poster-box" style="display:none;">
+                            <div class="video-play-circle"><i class="fas fa-seedling"></i></div>
+                            <span class="video-poster-title">مبادرة الهوية الوطنية بعنوان "جذورنا بتحمينا"</span>
+                        </div>
+                    </a>
+                    <span class="badge-tag">ملف مبادرة</span>
+                    <h3>مبادرة الهوية الوطنية بعنوان "جذورنا بتحمينا"</h3>
+                    <p>التوثيق التعريفي لمبادرة "جذورنا بتحمينا" وفعالياتها لربط الشباب بجذورهم الحضارية.</p>
+                    <a href="https://drive.google.com/file/d/1-CBjpxIfNQYGijyeg5egltmTtsFfAG1-/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fas fa-file-pdf"></i> تصفح الملف (PDF)
+                    </a>
+                </div>
+
+                <!-- 6 -->
+                <div class="card">
+                    <a href="https://drive.google.com/file/d/1OaMFG1Cocp8TBT2qH7km1Zk57O46ENNp/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="video-poster-link">
+                        <img src="https://drive.google.com/thumbnail?id=1OaMFG1Cocp8TBT2qH7km1Zk57O46ENNp&sz=w800" alt="كتيب مبادرة الهوية الوطنية" class="gallery-img" style="margin-bottom:0;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="video-poster-box" style="display:none;">
+                            <div class="video-play-circle"><i class="fas fa-book"></i></div>
+                            <span class="video-poster-title">كتيب مبادرة الهوية الوطنية</span>
+                        </div>
+                    </a>
+                    <span class="badge-tag">كتيب شامل</span>
+                    <h3>كتيب مبادرة الهوية الوطنية</h3>
+                    <p>دليل متكامل يتناول محاور المشروع وأنشطته التثقيفية ومخرجاته الطلابية والمجتمعية.</p>
+                    <a href="https://drive.google.com/file/d/1OaMFG1Cocp8TBT2qH7km1Zk57O46ENNp/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fas fa-file-pdf"></i> تصفح الكتيب (PDF)
+                    </a>
+                </div>
+
+                <!-- 7 -->
+                <div class="card">
+                    <a href="https://drive.google.com/file/d/19pLOT--jokCKOGENvkdFtKtSX4XTlb96/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="video-poster-link">
+                        <img src="https://drive.google.com/thumbnail?id=19pLOT--jokCKOGENvkdFtKtSX4XTlb96&sz=w800" alt="مطوية تراث يتنفس وهوية تبني، من معابد الشمس إلى وثائق اليوم" class="gallery-img" style="margin-bottom:0;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="video-poster-box" style="display:none;">
+                            <div class="video-play-circle"><i class="fas fa-landmark"></i></div>
+                            <span class="video-poster-title">مطوية تراث يتنفس وهوية تبني</span>
+                        </div>
+                    </a>
+                    <span class="badge-tag">مطوية تراثية</span>
+                    <h3>مطوية تراث يتنفس وهوية تبني، من معابد الشمس إلى وثائق اليوم</h3>
+                    <p>رحلة عبر استمرارية الحضارة المصرية من معابد الشمس القديمة إلى وثائق العصر الحديث.</p>
+                    <a href="https://drive.google.com/file/d/19pLOT--jokCKOGENvkdFtKtSX4XTlb96/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fas fa-file-pdf"></i> تصفح المطوية (PDF)
+                    </a>
+                </div>
+
+                <!-- 8 -->
+                <div class="card">
+                    <a href="https://drive.google.com/file/d/1E9a7_e6cbDOzgOsEJ4LRmkOiugnU9fHk/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="video-poster-link">
+                        <img src="https://drive.google.com/thumbnail?id=1E9a7_e6cbDOzgOsEJ4LRmkOiugnU9fHk&sz=w800" alt="مطوية تراث من طين ونغم من عصا" class="gallery-img" style="margin-bottom:0;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="video-poster-box" style="display:none;">
+                            <div class="video-play-circle"><i class="fas fa-drum"></i></div>
+                            <span class="video-poster-title">مطوية تراث من طين ونغم من عصا</span>
+                        </div>
+                    </a>
+                    <span class="badge-tag">تراث لا مادي</span>
+                    <h3>مطوية تراث من طين ونغم من عصا</h3>
+                    <p>قراءة في التراث الشعبي المصري الأصيل وارتباط الفنون والحرف التقليدية بالهوية الوطنية.</p>
+                    <a href="https://drive.google.com/file/d/1E9a7_e6cbDOzgOsEJ4LRmkOiugnU9fHk/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fas fa-file-pdf"></i> تصفح المطوية (PDF)
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             5. الدورات التدريبية والندوات (6 فعاليات موثقة بالصور)
+             ========================================== -->
+        <section id="workshops" class="tab-section">
+            <div class="section-header">
+                <h2>الدورات التدريبية والندوات</h2>
+                <p>اللقاءات الفكرية وورش العمل التثقيفية المنفذة ضمن المشروع</p>
+            </div>
+
+            <!-- 1. دورة تدريبية (3 صور) -->
+            <div class="card" style="margin-bottom: 30px;">
+                <span class="badge-tag"><i class="fas fa-chalkboard-teacher"></i> دورة تدريبية</span>
+                <h3 style="font-size: 22px; margin-bottom: 8px;">دورة تدريبية بعنوان: ربط الهوية الوطنية بالتاريخ والثقافة المصرية</h3>
+                <p style="color: var(--pharaonic-gold, #b8860b); font-weight: 700; margin-bottom: 20px;">
+                    <i class="fas fa-user-tie" style="margin-left: 6px;"></i>
+                    المحاضر: أ.م.د / ربيع محمود السيد – أستاذ الآثار الإسلامية المساعد، كلية الآثار – جامعة الفيوم
+                </p>
+                <div class="grid-3">
+                    <img src="assets/images/workshop1-1.jpg" alt="ربط الهوية الوطنية بالتاريخ والثقافة المصرية - 1" class="gallery-img" style="margin-bottom: 0; height: 230px; object-fit: cover;">
+                    <img src="assets/images/workshop1-2.jpg" alt="ربط الهوية الوطنية بالتاريخ والثقافة المصرية - 2" class="gallery-img" style="margin-bottom: 0; height: 230px; object-fit: cover;">
+                    <img src="assets/images/workshop1-3.jpg" alt="ربط الهوية الوطنية بالتاريخ والثقافة المصرية - 3" class="gallery-img" style="margin-bottom: 0; height: 230px; object-fit: cover;">
+                </div>
+            </div>
+
+            <!-- 2. دورة تدريبية (4 صور) -->
+            <div class="card" style="margin-bottom: 30px;">
+                <span class="badge-tag"><i class="fas fa-chalkboard-teacher"></i> دورة تدريبية</span>
+                <h3 style="font-size: 22px; margin-bottom: 8px;">دورة تدريبية بعنوان: الشباب والهوية الوطنية</h3>
+                <p style="color: var(--pharaonic-gold, #b8860b); font-weight: 700; margin-bottom: 20px;">
+                    <i class="fas fa-user-tie" style="margin-left: 6px;"></i>
+                    المحاضر: أ.د / حمادة ثابت – أستاذ الآثار الإسلامية، كلية الآثار – جامعة الفيوم
+                </p>
+                <div class="grid-2">
+                    <img src="assets/images/workshop2-1.jpg" alt="الشباب والهوية الوطنية - 1" class="gallery-img" style="margin-bottom: 0; height: 250px; object-fit: cover;">
+                    <img src="assets/images/workshop2-2.jpg" alt="الشباب والهوية الوطنية - 2" class="gallery-img" style="margin-bottom: 0; height: 250px; object-fit: cover;">
+                    <img src="assets/images/workshop2-3.jpg" alt="الشباب والهوية الوطنية - 3" class="gallery-img" style="margin-bottom: 0; height: 250px; object-fit: cover;">
+                    <img src="assets/images/workshop2-4.jpg" alt="الشباب والهوية الوطنية - 4" class="gallery-img" style="margin-bottom: 0; height: 250px; object-fit: cover;">
+                </div>
+            </div>
+
+            <!-- 3. دورة تدريبية (3 صور) -->
+            <div class="card" style="margin-bottom: 30px;">
+                <span class="badge-tag"><i class="fas fa-chalkboard-teacher"></i> دورة تدريبية</span>
+                <h3 style="font-size: 22px; margin-bottom: 8px;">دورة تدريبية بعنوان: التحديات التي تواجه التراث</h3>
+                <p style="color: var(--pharaonic-gold, #b8860b); font-weight: 700; margin-bottom: 20px;">
+                    <i class="fas fa-user-tie" style="margin-left: 6px;"></i>
+                    المحاضر: أ.م.د / نيفين كمال – أستاذ ترميم الآثار المساعد، كلية الآثار – جامعة الفيوم
+                </p>
+                <div class="grid-3">
+                    <img src="assets/images/workshop3-1.jpg" alt="التحديات التي تواجه التراث - 1" class="gallery-img" style="margin-bottom: 0; height: 230px; object-fit: cover;">
+                    <img src="assets/images/workshop3-2.jpg" alt="التحديات التي تواجه التراث - 2" class="gallery-img" style="margin-bottom: 0; height: 230px; object-fit: cover;">
+                    <img src="assets/images/workshop3-3.jpg" alt="التحديات التي تواجه التراث - 3" class="gallery-img" style="margin-bottom: 0; height: 230px; object-fit: cover;">
+                </div>
+            </div>
+
+            <!-- 4. دورة تدريبية (3 صور) -->
+            <div class="card" style="margin-bottom: 30px;">
+                <span class="badge-tag"><i class="fas fa-chalkboard-teacher"></i> دورة تدريبية</span>
+                <h3 style="font-size: 22px; margin-bottom: 8px;">دورة تدريبية بعنوان: تعزيز الشعور بالانتماء والولاء للوطن</h3>
+                <p style="color: var(--pharaonic-gold, #b8860b); font-weight: 700; margin-bottom: 20px;">
+                    <i class="fas fa-user-tie" style="margin-left: 6px;"></i>
+                    المحاضر: د / رمضان الصوفي – مدرس الآثار الإسلامية، كلية الآثار – جامعة الفيوم
+                </p>
+                <div class="grid-3">
+                    <img src="assets/images/workshop4-1.jpg" alt="تعزيز الشعور بالانتماء والولاء للوطن - 1" class="gallery-img" style="margin-bottom: 0; height: 230px; object-fit: cover;">
+                    <img src="assets/images/workshop4-2.jpg" alt="تعزيز الشعور بالانتماء والولاء للوطن - 2" class="gallery-img" style="margin-bottom: 0; height: 230px; object-fit: cover;">
+                    <img src="assets/images/workshop4-3.jpg" alt="تعزيز الشعور بالانتماء والولاء للوطن - 3" class="gallery-img" style="margin-bottom: 0; height: 230px; object-fit: cover;">
+                </div>
+            </div>
+
+            <!-- 5. ندوة (4 صور) -->
+            <div class="card" style="margin-bottom: 30px;">
+                <span class="badge-tag"><i class="fas fa-users"></i> ندوة تثقيفية</span>
+                <h3 style="font-size: 22px; margin-bottom: 8px;">ندوة بعنوان: ترسيخ الهوية الوطنية لمواجهة الإرهاب الفكري</h3>
+                <p style="color: var(--pharaonic-gold, #b8860b); font-weight: 700; margin-bottom: 20px;">
+                    <i class="fas fa-user-tie" style="margin-left: 6px;"></i>
+                    يحاضر بها: الفريق الإداري بالمشروع – كلية الآثار، جامعة الفيوم
+                </p>
+                <div class="grid-2">
+                    <img src="assets/images/workshop5-1.jpg" alt="ندوة ترسيخ الهوية الوطنية لمواجهة الإرهاب الفكري - 1" class="gallery-img" style="margin-bottom: 0; height: 250px; object-fit: cover;">
+                    <img src="assets/images/workshop5-2.jpg" alt="ندوة ترسيخ الهوية الوطنية لمواجهة الإرهاب الفكري - 2" class="gallery-img" style="margin-bottom: 0; height: 250px; object-fit: cover;">
+                    <img src="assets/images/workshop5-3.jpg" alt="ندوة ترسيخ الهوية الوطنية لمواجهة الإرهاب الفكري - 3" class="gallery-img" style="margin-bottom: 0; height: 250px; object-fit: cover;">
+                    <img src="assets/images/workshop5-4.jpg" alt="ندوة ترسيخ الهوية الوطنية لمواجهة الإرهاب الفكري - 4" class="gallery-img" style="margin-bottom: 0; height: 250px; object-fit: cover;">
+                </div>
+            </div>
+
+            <!-- 6. ندوة مدرسة عائشة حسانين الثانوية بنات (3 صور) -->
+            <div class="card" style="margin-bottom: 30px;">
+                <span class="badge-tag"><i class="fas fa-school"></i> ندوة مجتمعية</span>
+                <h3 style="font-size: 22px; margin-bottom: 8px;">ندوة بمدرسة عائشة حسانين الثانوية بنات</h3>
+                <p style="color: var(--pharaonic-gold, #b8860b); font-weight: 700; margin-bottom: 20px;">
+                    <i class="fas fa-user-tie" style="margin-left: 6px;"></i>
+                    يحاضر بها: الفريق الإداري بالمشروع
+                </p>
+                <div class="grid-3">
+                    <img src="assets/images/workshop6-1.jpg" alt="ندوة بمدرسة عائشة حسانين الثانوية بنات - 1" class="gallery-img" style="margin-bottom: 0; height: 230px; object-fit: cover;">
+                    <img src="assets/images/workshop6-2.jpg" alt="ندوة بمدرسة عائشة حسانين الثانوية بنات - 2" class="gallery-img" style="margin-bottom: 0; height: 230px; object-fit: cover;">
+                    <img src="assets/images/workshop6-3.jpg" alt="ندوة بمدرسة عائشة حسانين الثانوية بنات - 3" class="gallery-img" style="margin-bottom: 0; height: 230px; object-fit: cover;">
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             6. الفاعلية الثقافية "مبادرة جذورنا بتحمينا"
+             ========================================== -->
+        <section id="initiative" class="tab-section">
+            <div class="section-header">
+                <h2>مبادرة الهوية الوطنية: "جذورنا بتحمينا"</h2>
+                <p>الفاعلية الثقافية الكبرى بكلية الآثار – جامعة الفيوم والتغطية الإعلامية المصاحبة لها</p>
+            </div>
+
+            <!-- بطاقة التعريف والحضور -->
+            <div class="card" style="margin-bottom: 35px;">
+                <span class="badge-tag"><i class="fas fa-seedling"></i> الفاعلية الثقافية الكبرى</span>
+                <h3 style="font-size: 24px; margin-bottom: 10px;">مبادرة الهوية الوطنية "جذورنا بتحمينا"</h3>
+                <p style="color: var(--pharaonic-gold, #b8860b); font-weight: 700; font-size: 16px; margin-bottom: 20px;">
+                    <i class="fas fa-microphone-alt" style="margin-left: 6px;"></i>
+                    يحاضر بها: الفريق الإداري والتنفيذي للمشروع – كلية الآثار، جامعة الفيوم
+                </p>
+
+                <div class="highlight-note" style="margin-bottom: 25px; background: rgba(212, 175, 55, 0.06); border-right: 4px solid var(--pharaonic-gold, #d4af37); padding: 18px 20px; border-radius: 10px;">
+                    <h4 style="margin-bottom: 14px; font-size: 18px; color: var(--royal-blue, #0f2537);">
+                        <i class="fas fa-users" style="color: var(--pharaonic-gold, #d4af37); margin-left: 8px;"></i>
+                        بحضور وتـشـريـف السـادة:
+                    </h4>
+                    <ul style="list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; line-height: 1.7;">
+                        <li><i class="fas fa-award" style="color: var(--pharaonic-gold, #d4af37); margin-left: 8px;"></i><strong>الأستاذ الدكتور / محمد كمال خلاف</strong> – عميد الكلية</li>
+                        <li><i class="fas fa-award" style="color: var(--pharaonic-gold, #d4af37); margin-left: 8px;"></i><strong>الأستاذ الدكتور / عبد الرحمن السروجي</strong> – وكيل الكلية لشؤون التعليم والطلاب</li>
+                        <li><i class="fas fa-award" style="color: var(--pharaonic-gold, #d4af37); margin-left: 8px;"></i><strong>الأستاذة الدكتورة / أسماء محمد إسماعيل</strong> – وكيل الكلية لشؤون خدمة المجتمع وتنمية البيئة</li>
+                        <li><i class="fas fa-award" style="color: var(--pharaonic-gold, #d4af37); margin-left: 8px;"></i><strong>الدكتورة / مروة أحمد عويس</strong> – مستشار المشروع</li>
+                        <li><i class="fas fa-award" style="color: var(--pharaonic-gold, #d4af37); margin-left: 8px;"></i><strong>الدكتور / محمد رفعت</strong> – نائب مستشار المشروع</li>
+                        <li><i class="fas fa-landmark" style="color: var(--pharaonic-gold, #d4af37); margin-left: 8px;"></i><strong>الأستاذ / أشرف صبحي</strong> – مدير عام الآثار بالفيوم</li>
+                        <li><i class="fas fa-landmark" style="color: var(--pharaonic-gold, #d4af37); margin-left: 8px;"></i><strong>الأستاذ / سيد الشورة</strong> – مدير عام الآثار الأسبق بمحافظة الفيوم</li>
+                        <li><i class="fas fa-landmark" style="color: var(--pharaonic-gold, #d4af37); margin-left: 8px;"></i><strong>الأستاذة / ميرفت عازر</strong> – أخصائية ترميم الآثار بمنطقة آثار الفيوم</li>
+                    </ul>
+                </div>
+
+                <!-- 6 صور كلية الآثار جامعة الفيوم -->
+                <h4 style="font-size: 18px; margin-bottom: 15px; color: var(--royal-blue, #0f2537);">
+                    <i class="fas fa-camera" style="color: var(--pharaonic-gold, #d4af37); margin-left: 8px;"></i>
+                    لقطات من فعاليات المبادرة – كلية الآثار، جامعة الفيوم
+                </h4>
+                <div class="grid-3">
+                    <img src="assets/images/gozorna1.jpg" alt="مبادرة الهوية الوطنية - كلية الآثار 1" class="gallery-img" style="margin-bottom: 0; height: 230px; object-fit: cover;">
+                    <img src="assets/images/gozorna2.jpg" alt="مبادرة الهوية الوطنية - كلية الآثار 2" class="gallery-img" style="margin-bottom: 0; height: 230px; object-fit: cover;">
+                    <img src="assets/images/gozorna3.jpg" alt="مبادرة الهوية الوطنية - كلية الآثار 3" class="gallery-img" style="margin-bottom: 0; height: 230px; object-fit: cover;">
+                    <img src="assets/images/gozorna4.jpg" alt="مبادرة الهوية الوطنية - كلية الآثار 4" class="gallery-img" style="margin-bottom: 0; height: 230px; object-fit: cover;">
+                    <img src="assets/images/gozorna5.jpg" alt="مبادرة الهوية الوطنية - كلية الآثار 5" class="gallery-img" style="margin-bottom: 0; height: 230px; object-fit: cover;">
+                    <img src="assets/images/gozorna6.jpg" alt="مبادرة الهوية الوطنية - كلية الآثار 6" class="gallery-img" style="margin-bottom: 0; height: 230px; object-fit: cover;">
+                </div>
+            </div>
+
+            <!-- قسم التغطية الإعلامية -->
+            <div class="section-header" style="margin-top: 40px;">
+                <h2>التغطية الإعلامية للمبادرة</h2>
+                <p>أصداء مبادرة الهوية الوطنية "جذورنا بتحمينا" في المواقع الصحفية والإعلامية</p>
+            </div>
+
+            <!-- 1. موقع البوابة (3 صور) -->
+            <div class="card" style="margin-bottom: 30px;">
+                <span class="badge-tag"><i class="fas fa-newspaper"></i> تغطية صحفية</span>
+                <h3 style="font-size: 21px; margin-bottom: 18px;">موقع البوابة نيوز</h3>
+                <div class="grid-3">
+                    <img src="assets/images/media-bawaba1.jpg" alt="تغطية موقع البوابة - 1" class="gallery-img" style="margin-bottom: 0; height: 230px; object-fit: cover;">
+                    <img src="assets/images/media-bawaba2.jpg" alt="تغطية موقع البوابة - 2" class="gallery-img" style="margin-bottom: 0; height: 230px; object-fit: cover;">
+                    <img src="assets/images/media-bawaba3.jpg" alt="تغطية موقع البوابة - 3" class="gallery-img" style="margin-bottom: 0; height: 230px; object-fit: cover;">
+                </div>
+            </div>
+
+            <!-- 2. موقع الوفد (3 صور) -->
+            <div class="card" style="margin-bottom: 30px;">
+                <span class="badge-tag"><i class="fas fa-newspaper"></i> تغطية صحفية</span>
+                <h3 style="font-size: 21px; margin-bottom: 18px;">بوابة الوفد الإلكترونية</h3>
+                <div class="grid-3">
+                    <img src="assets/images/media-wafd1.jpg" alt="تغطية موقع الوفد - 1" class="gallery-img" style="margin-bottom: 0; height: 230px; object-fit: cover;">
+                    <img src="assets/images/media-wafd2.jpg" alt="تغطية موقع الوفد - 2" class="gallery-img" style="margin-bottom: 0; height: 230px; object-fit: cover;">
+                    <img src="assets/images/media-wafd3.jpg" alt="تغطية موقع الوفد - 3" class="gallery-img" style="margin-bottom: 0; height: 230px; object-fit: cover;">
+                </div>
+            </div>
+
+            <!-- 3. موقع الدستور (3 صور) -->
+            <div class="card" style="margin-bottom: 30px;">
+                <span class="badge-tag"><i class="fas fa-newspaper"></i> تغطية صحفية</span>
+                <h3 style="font-size: 21px; margin-bottom: 18px;">جريدة الدستور</h3>
+                <div class="grid-3">
+                    <img src="assets/images/media-dostor1.jpg" alt="تغطية موقع الدستور - 1" class="gallery-img" style="margin-bottom: 0; height: 230px; object-fit: cover;">
+                    <img src="assets/images/media-dostor2.jpg" alt="تغطية موقع الدستور - 2" class="gallery-img" style="margin-bottom: 0; height: 230px; object-fit: cover;">
+                    <img src="assets/images/media-dostor3.jpg" alt="تغطية موقع الدستور - 3" class="gallery-img" style="margin-bottom: 0; height: 230px; object-fit: cover;">
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             7. المنشورات الثقافية
+             ========================================== -->
+        <section id="publications" class="tab-section">
+            <div class="section-header">
+                <h2>المنشورات الثقافية</h2>
+                <p>سلسلة المنشورات التوعوية والأثرية المنشورة عبر الصفحة الرسمية للمشروع على فيسبوك</p>
+            </div>
+
+            <div class="grid-3">
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-mosque"></i></div>
+                    <span class="badge-tag">آثار إسلامية</span>
+                    <h3>تأسيس القاهرة التاريخية</h3>
+                    <p>قصة نشأة القاهرة وتطورها المعماري والحضاري كمنارة للعلم والثقافة عبر العصور.</p>
+                    <a href="https://www.facebook.com/share/p/1CsySneg3g/" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fab fa-facebook"></i> عرض المنشور على فيسبوك
+                    </a>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-crown"></i></div>
+                    <span class="badge-tag">تاريخ وحضارة</span>
+                    <h3>الملكة حتشبسوت</h3>
+                    <p>إضاءة على عهد الملكة حتشبسوت وإنجازاتها المعمارية والتجارية في تاريخ مصر القديمة.</p>
+                    <a href="https://www.facebook.com/share/p/18Wvxjyks6/" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fab fa-facebook"></i> عرض المنشور على فيسبوك
+                    </a>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-mountain"></i></div>
+                    <span class="badge-tag">تراث الفيوم</span>
+                    <h3>وادي الحيتان</h3>
+                    <p>أهمية محمية وادي الحيتان بالفيوم كأحد أهم مواقع التراث الطبيعي العالمي المسجلة باليونسكو.</p>
+                    <a href="https://www.facebook.com/share/p/18HNsMfi9V/" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fab fa-facebook"></i> عرض المنشور على فيسبوك
+                    </a>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-water"></i></div>
+                    <span class="badge-tag">تراث الفيوم</span>
+                    <h3>بحيرة قارون</h3>
+                    <p>التاريخ الجغرافي والأثري لبحيرة قارون وارتباطها بالحضارة المصرية القديمة في إقليم الفيوم.</p>
+                    <a href="https://www.facebook.com/share/p/1BtAeL7ezZ/" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fab fa-facebook"></i> عرض المنشور على فيسبوك
+                    </a>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-gopuram"></i></div>
+                    <span class="badge-tag">آثار مصرية</span>
+                    <h3>معبد إدفو</h3>
+                    <p>جولة معرفية في معبد حورس بإدفو، أحد أكثر المعابد المصرية القديمة اكتمالاً وروعة معمارية.</p>
+                    <a href="https://www.facebook.com/share/p/1AzYzXaEUW/" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fab fa-facebook"></i> عرض المنشور على فيسبوك
+                    </a>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-drum"></i></div>
+                    <span class="badge-tag">تراث لا مادي</span>
+                    <h3>فن التحطيب</h3>
+                    <p>جذور فن التحطيب في النقوش المصرية القديمة واستمراريته كتراث شعبي أصيل مسجل باليونسكو.</p>
+                    <a href="https://www.facebook.com/share/p/1Cg5hFJWBV/" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fab fa-facebook"></i> عرض المنشور على فيسبوك
+                    </a>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-place-of-worship"></i></div>
+                    <span class="badge-tag">منارة فكرية</span>
+                    <h3>الجامع الأزهر</h3>
+                    <p>دور الجامع الأزهر الشريف التاريخي والمعماري في نشر الوسطية وحفظ الهوية الثقافية والوطنية.</p>
+                    <a href="https://www.facebook.com/share/p/1GnLx1ezBP/" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fab fa-facebook"></i> عرض المنشور على فيسبوك
+                    </a>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-book-reader"></i></div>
+                    <span class="badge-tag">صرح معرفي</span>
+                    <h3>مكتبة الإسكندرية</h3>
+                    <p>إرث مكتبة الإسكندرية القديمة وإحياء دورها الحضاري كجسر للتواصل العلمي والثقافي.</p>
+                    <a href="https://www.facebook.com/share/p/1D1ocpGAFc/" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fab fa-facebook"></i> عرض المنشور على فيسبوك
+                    </a>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-scroll"></i></div>
+                    <span class="badge-tag">علوم وطب</span>
+                    <h3>بردية إدوين سميث</h3>
+                    <p>ريادة المصريين القدماء في الطب والجراحة من خلال أقدم وثيقة طبية علمية في التاريخ.</p>
+                    <a href="https://www.facebook.com/share/p/1D87FF5LVk/" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fab fa-facebook"></i> عرض المنشور على فيسبوك
+                    </a>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-ruler-vertical"></i></div>
+                    <span class="badge-tag">عمارة وهندسة</span>
+                    <h3>مقياس النيل بالروضة</h3>
+                    <p>عبقرية الهندسة المائية في قياس فيضان النيل وتنظيم شؤون الري والاقتصاد في مصر الإسلامية.</p>
+                    <a href="https://www.facebook.com/share/p/1bLPqSdAUj/" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fab fa-facebook"></i> عرض المنشور على فيسبوك
+                    </a>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-home"></i></div>
+                    <span class="badge-tag">عمارة إسلامية</span>
+                    <h3>بيت السحيمي</h3>
+                    <p>نموذج فريد للعمارة السكنية الإسلامية بالقاهرة التاريخية وما تعكسه من ذوق فني وبيئي رفيع.</p>
+                    <a href="https://www.facebook.com/share/p/1HgXvcJDrN/" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fab fa-facebook"></i> عرض المنشور على فيسبوك
+                    </a>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-chess-board"></i></div>
+                    <span class="badge-tag">حياة يومية</span>
+                    <h3>لعبة السنت</h3>
+                    <p>لمحة عن الحياة الاجتماعية والترفيهية في مصر القديمة من خلال أشهر الألعاب اللوحية الأثرية.</p>
+                    <a href="https://www.facebook.com/share/p/1FJmBjzaw4/" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fab fa-facebook"></i> عرض المنشور على فيسبوك
+                    </a>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-medal"></i></div>
+                    <span class="badge-tag">تاريخ حديث</span>
+                    <h3>حرب أكتوبر</h3>
+                    <p>ملحمة العبور واسترداد الأرض والكرامة كامتداد لبطولات الجيش المصري عبر التاريخ.</p>
+                    <a href="https://www.facebook.com/share/p/1GojP1q3jY/" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fab fa-facebook"></i> عرض المنشور على فيسبوك
+                    </a>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-bolt"></i></div>
+                    <span class="badge-tag">إنجاز قومي</span>
+                    <h3>السد العالي</h3>
+                    <p>قصة بناء السد العالي كأعظم مشروع هندسي في القرن العشرين لحماية مصر وتحقيق التنمية.</p>
+                    <a href="https://www.facebook.com/share/p/1CnVabaFyU/" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fab fa-facebook"></i> عرض المنشور على فيسبوك
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             8. المواد التثقيفية (14 فيديو بأغلفة عربية احترافية)
+             ========================================== -->
+        <section id="educational" class="tab-section">
+            <div class="section-header">
+                <h2>المواد التثقيفية</h2>
+                <p>سلسلة الفيديوهات الوثائقية والتوعوية من إنتاج طلاب المشروع</p>
+            </div>
+
+            <div class="grid-3">
+                <!-- 1 -->
+                <div class="card">
+                    <a href="https://www.facebook.com/61578008881270/videos/941102991454839/" target="_blank" rel="noopener noreferrer" class="video-poster-link">
+                        <img src="assets/images/vid1.jpg" alt="رحلة من الأهرامات للنيل" class="gallery-img" style="margin-bottom:0;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="video-poster-box" style="display:none;">
+                            <div class="video-play-circle"><i class="fas fa-play"></i></div>
+                            <span class="video-poster-title">رحلة من الأهرامات للنيل</span>
+                        </div>
+                    </a>
+                    <span class="badge-tag">تاريخ وحضارة</span>
+                    <h3>رحلة من الأهرامات للنيل</h3>
+                    <p>رحلة في أعماق الحضارة المصرية من الأهرامات إلى النيل لاكتشاف جذور الهوية الوطنية.</p>
+                    <a href="https://www.facebook.com/61578008881270/videos/941102991454839/" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fab fa-facebook"></i> تشغيل الفيديو على فيسبوك
+                    </a>
+                </div>
+
+                <!-- 2 -->
+                <div class="card">
+                    <a href="https://www.facebook.com/61578008881270/videos/3953411774882336/" target="_blank" rel="noopener noreferrer" class="video-poster-link">
+                        <img src="assets/images/vid2.jpg" alt="مسجد عمرو بن العاص" class="gallery-img" style="margin-bottom:0;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="video-poster-box" style="display:none;">
+                            <div class="video-play-circle"><i class="fas fa-play"></i></div>
+                            <span class="video-poster-title">مسجد عمرو بن العاص</span>
+                        </div>
+                    </a>
+                    <span class="badge-tag">عمارة إسلامية</span>
+                    <h3>مسجد عمرو بن العاص</h3>
+                    <p>هنا بدأ تاريخ العمارة الإسلامية في مصر؛ قصة أول جامع في إفريقيا وتاج الجوامع.</p>
+                    <a href="https://www.facebook.com/61578008881270/videos/3953411774882336/" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fab fa-facebook"></i> تشغيل الفيديو على فيسبوك
+                    </a>
+                </div>
+
+                <!-- 3 -->
+                <div class="card">
+                    <a href="https://www.facebook.com/61578008881270/videos/698730626339239/" target="_blank" rel="noopener noreferrer" class="video-poster-link">
+                        <img src="assets/images/vid3.jpg" alt="نجيب محفوظ" class="gallery-img" style="margin-bottom:0;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="video-poster-box" style="display:none;">
+                            <div class="video-play-circle"><i class="fas fa-play"></i></div>
+                            <span class="video-poster-title">نجيب محفوظ</span>
+                        </div>
+                    </a>
+                    <span class="badge-tag">رموز وطنية</span>
+                    <h3>نجيب محفوظ</h3>
+                    <p>عبقري الرواية العربية وصوت القاهرة الخالد الذي نقل ملامح الهوية المصرية للعالمية.</p>
+                    <a href="https://www.facebook.com/61578008881270/videos/698730626339239/" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fab fa-facebook"></i> تشغيل الفيديو على فيسبوك
+                    </a>
+                </div>
+
+                <!-- 4 -->
+                <div class="card">
+                    <a href="https://www.facebook.com/61578008881270/videos/3005642889609691/" target="_blank" rel="noopener noreferrer" class="video-poster-link">
+                        <img src="assets/images/vid4.jpg" alt="صلاح الدين الأيوبي" class="gallery-img" style="margin-bottom:0;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="video-poster-box" style="display:none;">
+                            <div class="video-play-circle"><i class="fas fa-play"></i></div>
+                            <span class="video-poster-title">صلاح الدين الأيوبي</span>
+                        </div>
+                    </a>
+                    <span class="badge-tag">شخصيات تاريخية</span>
+                    <h3>صلاح الدين الأيوبي</h3>
+                    <p>بطولات القائد صلاح الدين الأيوبي وآثاره الخالدة في الدفاع عن الوطن والحضارة.</p>
+                    <a href="https://www.facebook.com/61578008881270/videos/3005642889609691/" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fab fa-facebook"></i> تشغيل الفيديو على فيسبوك
+                    </a>
+                </div>
+
+                <!-- 5 -->
+                <div class="card">
+                    <a href="https://www.facebook.com/61578008881270/videos/603015736186088/" target="_blank" rel="noopener noreferrer" class="video-poster-link">
+                        <img src="assets/images/vid5.jpg" alt="المتحف المصري الكبير" class="gallery-img" style="margin-bottom:0;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="video-poster-box" style="display:none;">
+                            <div class="video-play-circle"><i class="fas fa-play"></i></div>
+                            <span class="video-poster-title">المتحف المصري الكبير</span>
+                        </div>
+                    </a>
+                    <span class="badge-tag">صروح حضارية</span>
+                    <h3>المتحف المصري الكبير</h3>
+                    <p>رحلة عبر الزمن في أروقة المتحف المصري الكبير حيث تتجسد حكايات المصري القديم.</p>
+                    <a href="https://www.facebook.com/61578008881270/videos/603015736186088/" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fab fa-facebook"></i> تشغيل الفيديو على فيسبوك
+                    </a>
+                </div>
+
+                <!-- 6 -->
+                <div class="card">
+                    <a href="https://www.facebook.com/61578008881270/videos/1889651311889076/" target="_blank" rel="noopener noreferrer" class="video-poster-link">
+                        <img src="assets/images/vid6.jpg" alt="معبد الكرنك" class="gallery-img" style="margin-bottom:0;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="video-poster-box" style="display:none;">
+                            <div class="video-play-circle"><i class="fas fa-play"></i></div>
+                            <span class="video-poster-title">معبد الكرنك</span>
+                        </div>
+                    </a>
+                    <span class="badge-tag">آثار مصرية</span>
+                    <h3>معبد الكرنك</h3>
+                    <p>من هنا نبدأ فهم تاريخنا ونستمد جذورنا؛ جولة في أعظم دور العبادة في مصر القديمة.</p>
+                    <a href="https://www.facebook.com/61578008881270/videos/1889651311889076/" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fab fa-facebook"></i> تشغيل الفيديو على فيسبوك
+                    </a>
+                </div>
+
+                <!-- 7 -->
+                <div class="card">
+                    <a href="https://www.facebook.com/61578008881270/videos/743899281575403/" target="_blank" rel="noopener noreferrer" class="video-poster-link">
+                        <img src="assets/images/vid7.jpg" alt="المتحف اليوناني الروماني" class="gallery-img" style="margin-bottom:0;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="video-poster-box" style="display:none;">
+                            <div class="video-play-circle"><i class="fas fa-play"></i></div>
+                            <span class="video-poster-title">المتحف اليوناني الروماني</span>
+                        </div>
+                    </a>
+                    <span class="badge-tag">تواصل حضاري</span>
+                    <h3>المتحف اليوناني الروماني</h3>
+                    <p>في قلب الإسكندرية يقف المتحف اليوناني الروماني شاهدًا على تلاقح الحضارات على أرض مصر.</p>
+                    <a href="https://www.facebook.com/61578008881270/videos/743899281575403/" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fab fa-facebook"></i> تشغيل الفيديو على فيسبوك
+                    </a>
+                </div>
+
+                <!-- 8 -->
+                <div class="card">
+                    <a href="https://www.facebook.com/61578008881270/videos/1280777566837140/" target="_blank" rel="noopener noreferrer" class="video-poster-link">
+                        <img src="assets/images/vid8.jpg" alt="الكنيسة المعلقة" class="gallery-img" style="margin-bottom:0;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="video-poster-box" style="display:none;">
+                            <div class="video-play-circle"><i class="fas fa-play"></i></div>
+                            <span class="video-poster-title">الكنيسة المعلقة</span>
+                        </div>
+                    </a>
+                    <span class="badge-tag">آثار قبطية</span>
+                    <h3>الكنيسة المعلقة</h3>
+                    <p>من الكنيسة المعلقة لكنيسة مارجرجس؛ صفحات من تاريخ واحد يؤكد وحدة النسيج المصري.</p>
+                    <a href="https://www.facebook.com/61578008881270/videos/1280777566837140/" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fab fa-facebook"></i> تشغيل الفيديو على فيسبوك
+                    </a>
+                </div>
+
+                <!-- 9 -->
+                <div class="card">
+                    <a href="https://www.facebook.com/61578008881270/videos/785625974180181/" target="_blank" rel="noopener noreferrer" class="video-poster-link">
+                        <img src="assets/images/vid9.jpg" alt="الفيديو التشويقي للفيلم الوثائقي" class="gallery-img" style="margin-bottom:0;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="video-poster-box" style="display:none;">
+                            <div class="video-play-circle"><i class="fas fa-play"></i></div>
+                            <span class="video-poster-title">الفيديو التشويقي للفيلم الوثائقي</span>
+                        </div>
+                    </a>
+                    <span class="badge-tag">فيلم وثائقي</span>
+                    <h3>الفيديو التشويقي للفيلم الوثائقي</h3>
+                    <p>على أرض صاغت التاريخ ومن قلب معارك لا تُنسى يولد جيش لا يعرف الهزيمة.</p>
+                    <a href="https://www.facebook.com/61578008881270/videos/785625974180181/" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fab fa-facebook"></i> تشغيل الفيديو على فيسبوك
+                    </a>
+                </div>
+
+                <!-- 10 -->
+                <div class="card">
+                    <a href="https://www.facebook.com/share/v/1AtFTAALQV/" target="_blank" rel="noopener noreferrer" class="video-poster-link">
+                        <img src="assets/images/vid10.jpg" alt="الملكة حتشبسوت" class="gallery-img" style="margin-bottom:0;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="video-poster-box" style="display:none;">
+                            <div class="video-play-circle"><i class="fas fa-play"></i></div>
+                            <span class="video-poster-title">الملكة حتشبسوت</span>
+                        </div>
+                    </a>
+                    <span class="badge-tag">تاريخ وحضارة</span>
+                    <h3>الملكة حتشبسوت</h3>
+                    <p>وثائقي قصير يستعرض إنجازات الملكة حتشبسوت ودورها في نهضة الدولة المصرية القديمة.</p>
+                    <a href="https://www.facebook.com/share/v/1AtFTAALQV/" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fab fa-facebook"></i> تشغيل الفيديو على فيسبوك
+                    </a>
+                </div>
+
+                <!-- 11 -->
+                <div class="card">
+                    <a href="https://www.facebook.com/share/v/1J6thTrY3X/" target="_blank" rel="noopener noreferrer" class="video-poster-link">
+                        <img src="assets/images/vid11.jpg" alt="الفريق عبدالمنعم رياض" class="gallery-img" style="margin-bottom:0;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="video-poster-box" style="display:none;">
+                            <div class="video-play-circle"><i class="fas fa-play"></i></div>
+                            <span class="video-poster-title">الفريق عبدالمنعم رياض</span>
+                        </div>
+                    </a>
+                    <span class="badge-tag">بطولات عسكرية</span>
+                    <h3>الفريق عبدالمنعم رياض</h3>
+                    <p>سيرة الشهيد البطل الفريق عبدالمنعم رياض رمز التضحية والفداء في العسكرية المصرية.</p>
+                    <a href="https://www.facebook.com/share/v/1J6thTrY3X/" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fab fa-facebook"></i> تشغيل الفيديو على فيسبوك
+                    </a>
+                </div>
+
+                <!-- 12 -->
+                <div class="card">
+                    <a href="https://www.facebook.com/share/v/1CNcDbdLHZ/" target="_blank" rel="noopener noreferrer" class="video-poster-link">
+                        <img src="assets/images/vid12.jpg" alt="تطور السلاح عبر العصور" class="gallery-img" style="margin-bottom:0;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="video-poster-box" style="display:none;">
+                            <div class="video-play-circle"><i class="fas fa-play"></i></div>
+                            <span class="video-poster-title">تطور السلاح عبر العصور</span>
+                        </div>
+                    </a>
+                    <span class="badge-tag">التاريخ العسكري</span>
+                    <h3>تطور السلاح عبر العصور</h3>
+                    <p>رصد أثري وتاريخي لتطور التسليح والقدرات الدفاعية للجيش المصري منذ فجر التاريخ.</p>
+                    <a href="https://www.facebook.com/share/v/1CNcDbdLHZ/" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fab fa-facebook"></i> تشغيل الفيديو على فيسبوك
+                    </a>
+                </div>
+
+                <!-- 13 -->
+                <div class="card">
+                    <a href="https://www.facebook.com/share/v/1CKxiRCCXJ/" target="_blank" rel="noopener noreferrer" class="video-poster-link">
+                        <img src="assets/images/vid13.jpg" alt="الملك رمسيس الثاني" class="gallery-img" style="margin-bottom:0;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="video-poster-box" style="display:none;">
+                            <div class="video-play-circle"><i class="fas fa-play"></i></div>
+                            <span class="video-poster-title">الملك رمسيس الثاني</span>
+                        </div>
+                    </a>
+                    <span class="badge-tag">ملوك مصر</span>
+                    <h3>الملك رمسيس الثاني</h3>
+                    <p>ملامح من عهد الملك رمسيس الثاني ومعاركه التاريخية وآثاره الخالدة في ربوع مصر.</p>
+                    <a href="https://www.facebook.com/share/v/1CKxiRCCXJ/" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fab fa-facebook"></i> تشغيل الفيديو على فيسبوك
+                    </a>
+                </div>
+
+                <!-- 14 -->
+                <div class="card">
+                    <a href="https://www.facebook.com/share/v/17vs1E6LEa/" target="_blank" rel="noopener noreferrer" class="video-poster-link">
+                        <img src="assets/images/vid14.jpg" alt="الملك نعرمر" class="gallery-img" style="margin-bottom:0;" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="video-poster-box" style="display:none;">
+                            <div class="video-play-circle"><i class="fas fa-play"></i></div>
+                            <span class="video-poster-title">الملك نعرمر</span>
+                        </div>
+                    </a>
+                    <span class="badge-tag">فجر التاريخ</span>
+                    <h3>الملك نعرمر</h3>
+                    <p>قصة توحيد القطرين وتأسيس أول دولة مركزية في التاريخ على يد الملك نعرمر (مينا).</p>
+                    <a href="https://www.facebook.com/share/v/17vs1E6LEa/" target="_blank" rel="noopener noreferrer" class="doc-btn">
+                        <i class="fab fa-facebook"></i> تشغيل الفيديو على فيسبوك
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             9. الفريق الإداري
+             ========================================== -->
+        <section id="admin-team" class="tab-section">
+            <div class="section-header">
+                <h2>الفريق الإداري</h2>
+                <p>السادة أعضاء هيئة التدريس والطلاب أعضاء الإدارة بالمشروع - كلية الآثار</p>
+            </div>
+
+            <div class="grid-3">
+                <div class="card team-card">
+                    <div class="team-img">
+                        <img src="assets/images/admin1.jpg" alt="أ.د / حمادة ثابت محمود" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-tie\'></i>'">
+                    </div>
+                    <h3>أ.د / حمادة ثابت محمود</h3>
+                    <span class="team-role">أستاذ</span>
+                    <p>قسم الآثار الإسلامية</p>
+                </div>
+
+                <div class="card team-card">
+                    <div class="team-img">
+                        <img src="assets/images/admin2.jpg" alt="أ.م.د / محمد على محمد نصار" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-tie\'></i>'">
+                    </div>
+                    <h3>أ.م.د / محمد على محمد نصار</h3>
+                    <span class="team-role">أستاذ مساعد</span>
+                    <p>قسم الآثار المصرية</p>
+                </div>
+
+                <div class="card team-card">
+                    <div class="team-img">
+                        <img src="assets/images/admin3.jpg" alt="أ.م.د / مروة أحمد عويس" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-tie\'></i>'">
+                    </div>
+                    <h3>أ.م.د / مروة أحمد عويس</h3>
+                    <span class="team-role">أستاذ مساعد</span>
+                    <p>قسم الآثار المصرية</p>
+                </div>
+
+                <div class="card team-card">
+                    <div class="team-img">
+                        <img src="assets/images/admin4.jpg" alt="د / رمضان محمود صوفى" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-tie\'></i>'">
+                    </div>
+                    <h3>د / رمضان محمود صوفى</h3>
+                    <span class="team-role">مدرس</span>
+                    <p>قسم الآثار الإسلامية</p>
+                </div>
+
+                <div class="card team-card">
+                    <div class="team-img">
+                        <img src="assets/images/admin5.jpg" alt="د / محمد رفعت طه" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-tie\'></i>'">
+                    </div>
+                    <h3>د / محمد رفعت طه</h3>
+                    <span class="team-role">مدرس</span>
+                    <p>قسم ترميم الآثار</p>
+                </div>
+
+                <div class="card team-card">
+                    <div class="team-img">
+                        <img src="assets/images/admin6.jpg" alt="أحمد علي إبراهيم" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-graduate\'></i>'">
+                    </div>
+                    <h3>أحمد علي إبراهيم</h3>
+                    <span class="team-role">طالب بالفرقة الثالثة</span>
+                    <p>قسم ترميم الآثار</p>
+                </div>
+
+                <div class="card team-card">
+                    <div class="team-img">
+                        <img src="assets/images/admin7.jpg" alt="محمد عبد الحميد أصلان" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-graduate\'></i>'">
+                    </div>
+                    <h3>محمد عبد الحميد أصلان</h3>
+                    <span class="team-role">طالب بالفرقة الثالثة</span>
+                    <p>قسم ترميم الآثار</p>
+                </div>
+
+                <div class="card team-card">
+                    <div class="team-img">
+                        <img src="assets/images/admin8.jpg" alt="تغريد سلامة محمد" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-graduate\'></i>'">
+                    </div>
+                    <h3>تغريد سلامة محمد</h3>
+                    <span class="team-role">طالبة بالفرقة الثالثة</span>
+                    <p>قسم الآثار المصرية</p>
+                </div>
+
+                <div class="card team-card">
+                    <div class="team-img">
+                        <img src="assets/images/admin9.jpg" alt="رودينا عيد مصطفي" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-graduate\'></i>'">
+                    </div>
+                    <h3>رودينا عيد مصطفي</h3>
+                    <span class="team-role">طالبة بالفرقة الثالثة</span>
+                    <p>قسم الآثار المصرية</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             10. الفريق التنفيذي
+             ========================================== -->
+        <section id="exec-team" class="tab-section">
+            <div class="section-header">
+                <h2>الفريق التنفيذي</h2>
+                <p>طلاب كلية الآثار المشاركون في تنفيذ أنشطة وفعاليات المشروع</p>
+            </div>
+
+            <div class="grid-3">
+                <div class="card team-card">
+                    <div class="team-img">
+                        <img src="assets/images/student1.jpg" alt="الزهراء محمد شفيق" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-graduate\'></i>'">
+                    </div>
+                    <h3>الزهراء محمد شفيق</h3>
+                    <span class="team-role">طالبة بالفرقة الثالثة</span>
+                    <p>قسم ترميم الآثار</p>
+                </div>
+
+                <div class="card team-card">
+                    <div class="team-img">
+                        <img src="assets/images/student2.jpg" alt="إبراهيم محمد إبراهيم" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-graduate\'></i>'">
+                    </div>
+                    <h3>إبراهيم محمد إبراهيم</h3>
+                    <span class="team-role">طالب بالفرقة الثالثة</span>
+                    <p>قسم الآثار المصرية</p>
+                </div>
+
+                <div class="card team-card">
+                    <div class="team-img">
+                        <img src="assets/images/student3.jpg" alt="أحمد علي إبراهيم" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-graduate\'></i>'">
+                    </div>
+                    <h3>أحمد علي إبراهيم</h3>
+                    <span class="team-role">طالب بالفرقة الثالثة</span>
+                    <p>قسم ترميم الآثار</p>
+                </div>
+
+                <div class="card team-card">
+                    <div class="team-img">
+                        <img src="assets/images/student4.jpg" alt="تغريد سلامة محمد" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-graduate\'></i>'">
+                    </div>
+                    <h3>تغريد سلامة محمد</h3>
+                    <span class="team-role">طالبة بالفرقة الثالثة</span>
+                    <p>قسم الآثار المصرية</p>
+                </div>
+
+                <div class="card team-card">
+                    <div class="team-img">
+                        <img src="assets/images/student5.jpg" alt="حازم عبده عبدالرحمن" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-graduate\'></i>'">
+                    </div>
+                    <h3>حازم عبده عبدالرحمن</h3>
+                    <span class="team-role">طالب بالفرقة الثانية</span>
+                    <p>قسم الآثار المصرية</p>
+                </div>
+
+                <div class="card team-card">
+                    <div class="team-img">
+                        <img src="assets/images/student6.jpg" alt="روان عز الدين عمر" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-graduate\'></i>'">
+                    </div>
+                    <h3>روان عز الدين عمر</h3>
+                    <span class="team-role">طالبة بالفرقة الثالثة</span>
+                    <p>قسم الآثار المصرية</p>
+                </div>
+
+                <div class="card team-card">
+                    <div class="team-img">
+                        <img src="assets/images/student7.jpg" alt="رودينا عيد مصطفي" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-graduate\'></i>'">
+                    </div>
+                    <h3>رودينا عيد مصطفي</h3>
+                    <span class="team-role">طالبة بالفرقة الثالثة</span>
+                    <p>قسم الآثار المصرية</p>
+                </div>
+
+                <div class="card team-card">
+                    <div class="team-img">
+                        <img src="assets/images/student8.jpg" alt="سندس خالد اسماعيل" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-graduate\'></i>'">
+                    </div>
+                    <h3>سندس خالد اسماعيل</h3>
+                    <span class="team-role">طالبة بالفرقة الأولى</span>
+                    <p>شعبة عام</p>
+                </div>
+
+                <div class="card team-card">
+                    <div class="team-img">
+                        <img src="assets/images/student9.jpg" alt="سيف علاء فاروق" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-graduate\'></i>'">
+                    </div>
+                    <h3>سيف علاء فاروق</h3>
+                    <span class="team-role">طالب بالفرقة الثالثة</span>
+                    <p>قسم ترميم الآثار</p>
+                </div>
+
+                <div class="card team-card">
+                    <div class="team-img">
+                        <img src="assets/images/student10.jpg" alt="شهد محمد أنور" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-graduate\'></i>'">
+                    </div>
+                    <h3>شهد محمد أنور</h3>
+                    <span class="team-role">طالبة بالفرقة الثالثة</span>
+                    <p>قسم الآثار المصرية</p>
+                </div>
+
+                <div class="card team-card">
+                    <div class="team-img">
+                        <img src="assets/images/student11.jpg" alt="محمد عبدالحميد اصلان" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-graduate\'></i>'">
+                    </div>
+                    <h3>محمد عبدالحميد اصلان</h3>
+                    <span class="team-role">طالب بالفرقة الثالثة</span>
+                    <p>قسم ترميم الآثار</p>
+                </div>
+
+                <div class="card team-card">
+                    <div class="team-img">
+                        <img src="assets/images/student12.jpg" alt="مرنا محمد ابراهيم" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-graduate\'></i>'">
+                    </div>
+                    <h3>مرنا محمد ابراهيم</h3>
+                    <span class="team-role">طالبة بالفرقة الثالثة</span>
+                    <p>قسم ترميم الآثار</p>
+                </div>
+
+                <div class="card team-card">
+                    <div class="team-img">
+                        <img src="assets/images/student13.jpg" alt="مريم محسن سعد" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-graduate\'></i>'">
+                    </div>
+                    <h3>مريم محسن سعد</h3>
+                    <span class="team-role">طالبة بالفرقة الأولى</span>
+                    <p>قسم ترميم الآثار</p>
+                </div>
+
+                <div class="card team-card">
+                    <div class="team-img">
+                        <img src="assets/images/student14.jpg" alt="مريم ياسر عبد الرحمن" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-graduate\'></i>'">
+                    </div>
+                    <h3>مريم ياسر عبد الرحمن</h3>
+                    <span class="team-role">طالبة بالفرقة الأولى</span>
+                    <p>شعبة عام</p>
+                </div>
+
+                <div class="card team-card">
+                    <div class="team-img">
+                        <img src="assets/images/student15.jpg" alt="معاذ عماد محمد" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-graduate\'></i>'">
+                    </div>
+                    <h3>معاذ عماد محمد</h3>
+                    <span class="team-role">طالب بالفرقة الثالثة</span>
+                    <p>قسم الآثار المصرية</p>
+                </div>
+
+                <div class="card team-card">
+                    <div class="team-img">
+                        <img src="assets/images/student16.jpg" alt="ممدوح أحمد محمد" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-graduate\'></i>'">
+                    </div>
+                    <h3>ممدوح أحمد محمد</h3>
+                    <span class="team-role">طالب بالفرقة الثالثة</span>
+                    <p>قسم الآثار المصرية</p>
+                </div>
+
+                <div class="card team-card">
+                    <div class="team-img">
+                        <img src="assets/images/student17.jpg" alt="منة الله ابراهيم عبدالمنعم" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-graduate\'></i>'">
+                    </div>
+                    <h3>منة الله ابراهيم عبدالمنعم</h3>
+                    <span class="team-role">طالبة بالفرقة الثالثة</span>
+                    <p>قسم الآثار الإسلامية</p>
+                </div>
+
+                <div class="card team-card">
+                    <div class="team-img">
+                        <img src="assets/images/student18.jpg" alt="نورهان رمضان عبدالكريم" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-graduate\'></i>'">
+                    </div>
+                    <h3>نورهان رمضان عبدالكريم</h3>
+                    <span class="team-role">طالبة بالفرقة الثالثة</span>
+                    <p>قسم الآثار الإسلامية</p>
+                </div>
+
+                <div class="card team-card">
+                    <div class="team-img">
+                        <img src="assets/images/student19.jpg" alt="يارا جمال جمعة" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-user-graduate\'></i>'">
+                    </div>
+                    <h3>يارا جمال جمعة</h3>
+                    <span class="team-role">طالبة بالفرقة الأولى</span>
+                    <p>شعبة عام</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             تذييل الصفحة وحقوق الملكية (Footer & Copyright)
+             ========================================== -->
+        <footer class="site-footer">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h4>مشروع ترسيخ الهوية الوطنية لمواجهة الإرهاب الفكري من خلال دراسة تاريخ الآثار</h4>
+                    <p>كلية الآثار – جامعة الفيوم | مبادرة "جذورنا بتحمينا"</p>
+                </div>
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/profile.php?id=61578008881270" target="_blank" rel="noopener noreferrer" class="footer-fb-link">
+                        <i class="fab fa-facebook"></i> الصفحة الرسمية للمشروع على فيسبوك
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة © 2026 مشروع ترسيخ الهوية الوطنية – كلية الآثار، جامعة الفيوم</p>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- ملف الجافاسكريبت -->
+    <script src="script.js"></script>
+</body>
+</html>
